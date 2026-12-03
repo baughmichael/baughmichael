@@ -58,5 +58,5 @@ I build AI agent systems and the backend software behind them, mostly in TypeScr
   
 ## 📬 Let's Connect
 * **Location:** Bellevue, WA
-* **Contact:** jessejmb@uw.edu
+* **Contact:** baughm@uw.edu
 * **Resume:** Review my full work history and coursework in [Michael_Baugh_Resume.pdf](Michael_Baugh_Resume.pdf)
