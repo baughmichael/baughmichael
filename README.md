@@ -52,7 +52,7 @@ I build AI agent systems and the backend software behind them, mostly in TypeScr
 
 ### 🏥 Care Access: Washington Healthcare Deserts
 **Stack:** Python, pandas, shapely, folium, OpenStreetMap Overpass API
-* An analysis of healthcare access across Washington State, published as an [interactive map](https://github.com/jessebaugh/care-access-project).
+* An analysis of healthcare access across Washington State, published as an [interactive map](https://github.com/baughmichael/care-access-project).
 * Found near-zero emergency facilities per 10,000 residents in several rural eastern counties, including Whitman, Ferry, Lincoln and Stevens.
 * Maps 30-mile zones around emergency hospitals to show where coverage runs out.
   
